@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment configurations
+.env
+frontend/.env
+backend/.env
+
+# Local database folders and binaries
+backend/data/
+mongodb/
+mongodb.zip
+setup_mongodb.ps1
+
+# Production builds
+frontend/dist/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+*.log
